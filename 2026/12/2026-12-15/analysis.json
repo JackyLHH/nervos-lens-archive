@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "reportingDate": "2026-12-15",
+  "timeZone": "UTC",
+  "editionSha256": "f551943882ad8ad1f075554736c8d3c2c3c6e0853f0b05dfce6c874a282e7f89",
+  "supplementSha256": "95cb9b4f84ceff132cc7a875d8c192bf4997016a939ee64141c1fd628c0e8738",
+  "sentiment": null,
+  "market": {
+    "closeUsd": 0.0012903611227220398,
+    "marketCapUsd": 62536845.095643856,
+    "hashRatePhs": 96.19862935104194
+  },
+  "activity": {
+    "x": 19,
+    "reddit": 3,
+    "topics": 2,
+    "replies": 27
+  },
+  "telegram": {
+    "messageCount": 54,
+    "participantCount": 26,
+    "messagesPerUser": 2.076923076923077
+  },
+  "categories": {
+    "Protocol & Infrastructure": 2,
+    "Apps & Ecosystem Projects": 1,
+    "DAOs & Funding": 3,
+    "Community & Events": 1,
+    "Security & Incidents": 0,
+    "Others": 0
+  },
+  "projectMentions": {
+    "QuotaCell": 4,
+    "Quantum Purse": 3,
+    "ed25519-ccc": 1,
+    "FiberStream Pay": 1,
+    "FiberTap": 1,
+    "TicoWorld": 1
+  },
+  "forumFollowUps": {
+    "total": 21,
+    "inBriefings": 0,
+    "authorReplies": 7,
+    "questions": 1,
+    "updates": 7
+  },
+  "whatToWatch": null,
+  "developerMomentum": null,
+  "coverage": {
+    "incompleteFeeds": [],
+    "dailyActivitySnapshot": false,
+    "redditSnapshot": false,
+    "repliesPartial": false,
+    "redditPartial": false,
+    "redditEstimated": false,
+    "telegramPartial": false,
+    "forumFollowUpsPartial": false,
+    "projectMentionsPartial": false
+  },
+  "methods": {
+    "feeds": {
+      "x": "/api/grok-x/published",
+      "reddit": "/api/reddit",
+      "nervos-talk": "/api/nervos-talk?scope=activity"
+    },
+    "activity": "Use published daily totals when present, otherwise public feeds by creation time. Null means unavailable.",
+    "sentiment": "Only the reporting day contributes to mood and ranks. Coverage flags refer to the published edition.",
+    "editorial": "Dated edition including the lead story. What to Watch counts updates supported by that day’s public references.",
+    "projects": "Nonzero mentions in public titles and reply excerpts, deduplicated by text. Telegram counts once per project per daily summary.",
+    "forum": "Replies to earlier UTC days’ topics. Author and briefing counts may overlap other counts.",
+    "market": "Edition quotes from CoinGecko (USD, UTC) and CKB Explorer (PH/s, UTC+8).",
+    "developerMomentum": "CKB Pulse rolling windows are not historical UTC-day observations."
+  }
+}

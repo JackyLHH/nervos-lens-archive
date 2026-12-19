@@ -1,0 +1,187 @@
+{
+  "publication": "Nervos Lens",
+  "reportingDate": "2026-12-17",
+  "windowStart": "2026-12-17T00:00:00.000Z",
+  "windowEnd": "2026-12-18T00:00:00.000Z",
+  "generatedAt": "2026-12-18T00:33:19.244Z",
+  "url": "https://nervoslens.top/?view=digest&day=2026-12-18",
+  "sources": [
+    "x",
+    "nervos-talk",
+    "reddit"
+  ],
+  "market": {
+    "closeUsd": 0.001359937082703625,
+    "marketCapUsd": 66243093.85898999,
+    "hashRatePhs": 95.70521786507938
+  },
+  "topStory": {
+    "headline": "CKB Treasury debate weighs one-off grants and recurring funding",
+    "category": "DAOs & Funding",
+    "detail": "CKBA governance coordinator Mitch asked the community how the proposed on-chain CKB Treasury should distribute funds. The discussion compares one-off grants approved directly by the treasury with fixed-term programs that receive recurring funding and make their own grants to teams and individuals. A draft voting system and a local payout demo are in development, and the funding model is open for feedback.",
+    "urls": [
+      "https://talk.nervos.org/t/11489"
+    ]
+  },
+  "highlights": [
+    {
+      "category": "DAOs & Funding",
+      "detail": "CKAutomata, a proposal to automate harvesting Nervos DAO compensation, cleared the community discussion threshold and became eligible for a Metaforo vote. The funding update flagged questions about user demand.",
+      "urls": [
+        "https://x.com/ckbdaoupdates/status/2133512144989962620",
+        "https://talk.nervos.org/t/11454"
+      ]
+    },
+    {
+      "category": "Protocol & Infrastructure",
+      "detail": "Nervos Network highlighted that developers can deploy new signature schemes such as SPHINCS+ on CKB without a soft fork, allowing applications to add post-quantum signing as an opt-in feature.",
+      "urls": [
+        "https://x.com/nervosnetwork/status/2133520833448685972"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "Bitcoin Light showed Fiber taking shape inside its wallet and said support for the Nervos payment-channel network is coming.",
+      "urls": [
+        "https://x.com/bitcoinlightapp/status/2133563408121516340"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "Fiber Studio Mobile released an Android testnet build of a non-custodial wallet that runs a Fiber node on the phone.",
+      "urls": [
+        "https://talk.nervos.org/t/11496"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "The developer of CKB KeyWay shared a progress update on tools that give React app users email sign-in, a CKB account and a Fiber node, and invited feedback.",
+      "urls": [
+        "https://talk.nervos.org/t/11487"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "TEX Labs introduced TaskFiber for result-based payments over Fiber and shared demo and testnet links.",
+      "urls": [
+        "https://x.com/texlabsorg/status/2133553142398881908"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "CKBA invited testers to try Pocket Node, Oppalix, CKB Mines and Holdem Bulls on CKB testnet.",
+      "urls": [
+        "https://x.com/ckba_build/status/2133582948192674034"
+      ]
+    }
+  ],
+  "sentiment": {
+    "end": "2026-12-17",
+    "partial": true,
+    "gaps": [
+      "nervos-talk:headline-only",
+      "nervos-talk:partial-stream",
+      "reddit:headline-only",
+      "reddit:partial-comments",
+      "x:summary-only",
+      "x:legacy"
+    ],
+    "today": {
+      "start": "2026-12-17",
+      "end": "2026-12-17",
+      "days": 1,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "telegram"
+      ],
+      "sample": 61,
+      "topics": [
+        {
+          "name": "Fiber payments",
+          "trend": null
+        },
+        {
+          "name": "Fiber hackathon",
+          "trend": null
+        },
+        {
+          "name": "Quantum security",
+          "trend": null
+        },
+        {
+          "name": "Wallets & passkeys",
+          "trend": null
+        },
+        {
+          "name": "Builder tools",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 38,
+        "neutral": 50,
+        "negative": 12
+      },
+      "market": "Limited data",
+      "ecosystem": "Optimistic",
+      "note": ""
+    },
+    "week": {
+      "start": "2026-12-11",
+      "end": "2026-12-17",
+      "days": 7,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "reddit",
+        "telegram"
+      ],
+      "sample": 415,
+      "topics": [
+        {
+          "name": "Quantum security",
+          "trend": null
+        },
+        {
+          "name": "Fiber payments",
+          "trend": null
+        },
+        {
+          "name": "Fiber hackathon",
+          "trend": null
+        },
+        {
+          "name": "Wallets & passkeys",
+          "trend": null
+        },
+        {
+          "name": "CKB price",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 27,
+        "neutral": 59,
+        "negative": 14
+      },
+      "market": "Mixed",
+      "ecosystem": "Neutral",
+      "note": ""
+    }
+  },
+  "telegram": {
+    "date": "2026-12-17",
+    "messageCount": 66,
+    "participantCount": 27,
+    "paragraphs": [
+      "Fiber hackathon teams compared test runs of payment links, conditional payouts and mobile wallets. Feedback led to fixes for passkey setup and payment links that failed in a fresh browser. Testers also flagged confusing payment flows and double-payment risks. Participants asked how to submit their work and give judges access to private repositories.",
+      "Community Fund DAO discussion covered two proposals moving into voting and continued questions about whether automated Nervos DAO withdrawals address a clear user need."
+    ]
+  },
+  "downloads": {
+    "markdown": "https://nervoslens.top/api/briefings?day=2026-12-18",
+    "pdf": "https://nervoslens.top/editions/Nervos-Today-2026-12-17.pdf",
+    "jpg": "https://nervoslens.top/editions/Nervos-Today-2026-12-17.jpg"
+  }
+}

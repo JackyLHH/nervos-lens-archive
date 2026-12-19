@@ -1,0 +1,81 @@
+{
+  "publication": "Nervos Lens",
+  "reportingDate": "2026-12-14",
+  "windowStart": "2026-12-14T00:00:00.000Z",
+  "windowEnd": "2026-12-15T00:00:00.000Z",
+  "generatedAt": "2026-12-15T08:33:59.408Z",
+  "url": "https://nervoslens.top/?view=digest&day=2026-12-15",
+  "sources": [
+    "x",
+    "nervos-talk"
+  ],
+  "market": {
+    "closeUsd": 0.001248585026082795,
+    "marketCapUsd": 59736982.887711175,
+    "hashRatePhs": 101.55789570489875
+  },
+  "topStory": {
+    "headline": "A $20,000 challenge for Fiber builders",
+    "category": "Community & Events",
+    "detail": "An X post announced a $20,000 Fiber hackathon and encouraged participants to build apps for end users.",
+    "urls": [
+      "https://x.com/shelleymaeph/status/2132296736844722309"
+    ]
+  },
+  "highlights": [
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "FiberCircle reported 20 payments across five wallets in a testnet demo. Oppalix invited users to test CKB and cWBTC swaps on Fiber testnet.",
+      "urls": [
+        "https://talk.nervos.org/t/11469",
+        "https://talk.nervos.org/t/11470"
+      ]
+    },
+    {
+      "category": "Protocol & Infrastructure",
+      "detail": "X posts discussed how a CKB lock script can let users opt into SPHINCS+ signatures on mainnet without a hard fork.",
+      "urls": [
+        "https://x.com/0xrajaking/status/2132418145013084308",
+        "https://x.com/justholdit2021/status/2132514751859015791"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "CKB Community Fund DAO updates reported that CKAutomata reached the endorsement threshold for a vote and that QuotaCell qualified to proceed to a Metaforo vote.",
+      "urls": [
+        "https://x.com/ckbdaoupdates/status/2132295136935805013",
+        "https://x.com/ckbdaoupdates/status/2132458264587874553"
+      ]
+    },
+    {
+      "category": "Protocol & Infrastructure",
+      "detail": "Two Nervos Talk posts explored how CellScript Recipes could combine contract actions in a single transaction and how overlapping rules could leave a Cell with no viable way to spend it.",
+      "urls": [
+        "https://talk.nervos.org/t/11464",
+        "https://talk.nervos.org/t/11465"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "PagePay’s proposer outlined plans to test per-page Fiber payments on a real printer and cap how many payments are held at once.",
+      "urls": [
+        "https://talk.nervos.org/t/11403"
+      ]
+    }
+  ],
+  "sentiment": null,
+  "telegram": {
+    "date": "2026-12-14",
+    "messageCount": 42,
+    "participantCount": 19,
+    "paragraphs": [
+      "QuotaCell cleared the community endorsement threshold for voting. Discussion of CKAutomata raised questions about sustaining independent executors and whether withdrawal automation solves a problem depositors care about.",
+      "Fiber hackathon teams shared swap and conditional-payment demos. Builders compared options for hosting their nodes and presenting demos to judges."
+    ]
+  },
+  "downloads": {
+    "markdown": "https://nervoslens.top/api/briefings?day=2026-12-15",
+    "pdf": "https://nervoslens.top/editions/Nervos-Today-2026-12-14.pdf",
+    "jpg": "https://nervoslens.top/editions/Nervos-Today-2026-12-14.jpg"
+  }
+}

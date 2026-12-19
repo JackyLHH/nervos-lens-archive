@@ -1,0 +1,87 @@
+{
+  "publication": "Nervos Lens",
+  "reportingDate": "2026-12-15",
+  "windowStart": "2026-12-15T00:00:00.000Z",
+  "windowEnd": "2026-12-16T00:00:00.000Z",
+  "generatedAt": "2026-12-16T00:31:47.859Z",
+  "url": "https://nervoslens.top/?view=digest&day=2026-12-16",
+  "sources": [
+    "x",
+    "nervos-talk"
+  ],
+  "market": {
+    "closeUsd": 0.0012903611227220398,
+    "marketCapUsd": 62536845.095643856,
+    "hashRatePhs": 96.19862935104194
+  },
+  "topStory": {
+    "headline": "A post-quantum option for CKB holders",
+    "category": "Protocol & Infrastructure",
+    "detail": "CKBA said Quantum Purse already lets users opt in to SPHINCS+ signatures on CKB mainnet through a lock script, without a protocol upgrade. Nervos Network also highlighted how CKB lets holdings define their own spending rules.",
+    "urls": [
+      "https://x.com/ckba_build/status/2132857574856749062",
+      "https://x.com/nervosnetwork/status/2132787729092247556"
+    ]
+  },
+  "highlights": [
+    {
+      "category": "Protocol & Infrastructure",
+      "detail": "CKBA reported more than 650 online CKB full nodes across at least 20 countries and regions, naming France, the United States, Germany, Hong Kong and Singapore among the leading locations.",
+      "urls": [
+        "https://x.com/ckba_build/status/2132830541665779837"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "The QuotaCell discussion drew new forum activity around shared spending accounts for teams and applications on CKB.",
+      "urls": [
+        "https://talk.nervos.org/t/11447"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "A Nervos Talk member opened a discussion asking whether the Community Fund DAO should pause funding to review how it works.",
+      "urls": [
+        "https://talk.nervos.org/t/11476"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "FiberTap applied to the Spark Program with a proposal for pay-per-call utilities and an agent endpoint metered through Fiber L402.",
+      "urls": [
+        "https://talk.nervos.org/t/11474"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "The Spark committee declined separate grants for CKB script regression fixtures, FiberStream Pay and ed25519-ccc. It cited limited evidence of demand for standalone fixtures, overlap with existing Fiber payment tools, and a weak case for prioritizing the wallet integration now.",
+      "urls": [
+        "https://talk.nervos.org/t/11264",
+        "https://talk.nervos.org/t/11430",
+        "https://talk.nervos.org/t/11437"
+      ]
+    },
+    {
+      "category": "Community & Events",
+      "detail": "CryptoJobsList advertised a Payment Channel Team Lead opening at CKBA to lead open-source development on Fiber. The Fiber Network Product Hackathon announcement also drew new activity on Nervos Talk.",
+      "urls": [
+        "https://x.com/cryptojobslist/status/2132745342730846361",
+        "https://talk.nervos.org/t/11371"
+      ]
+    }
+  ],
+  "sentiment": null,
+  "telegram": {
+    "date": "2026-12-15",
+    "messageCount": 54,
+    "participantCount": 26,
+    "paragraphs": [
+      "QuotaCell’s voting update prompted questions about who would fund an independent audit before mainnet and whether applications planned to integrate its SDK. Fiber hackathon builders discussed testnet token support and asked how judging would treat products that might face licensing requirements after launch."
+    ]
+  },
+  "downloads": {
+    "markdown": "https://nervoslens.top/api/briefings?day=2026-12-16",
+    "pdf": "https://nervoslens.top/editions/Nervos-Today-2026-12-15.pdf",
+    "jpg": "https://nervoslens.top/editions/Nervos-Today-2026-12-15.jpg"
+  }
+}

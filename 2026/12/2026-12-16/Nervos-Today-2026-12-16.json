@@ -1,0 +1,188 @@
+{
+  "publication": "Nervos Lens",
+  "reportingDate": "2026-12-16",
+  "windowStart": "2026-12-16T00:00:00.000Z",
+  "windowEnd": "2026-12-17T00:00:00.000Z",
+  "generatedAt": "2026-12-17T03:57:54.000Z",
+  "url": "https://nervoslens.top/?view=digest&day=2026-12-17",
+  "sources": [
+    "x",
+    "nervos-talk",
+    "reddit"
+  ],
+  "market": {
+    "closeUsd": 0.0013222586052555202,
+    "marketCapUsd": 64637096.24803965,
+    "hashRatePhs": 94.30917537928278
+  },
+  "topStory": {
+    "headline": "Mapping CKB’s global network of 650+ nodes",
+    "category": "Protocol & Infrastructure",
+    "detail": "Nervos Network shared CKBA’s map of more than 650 online CKB full nodes across at least 20 countries and regions. CKBA explained that the map estimates node locations from IP addresses.",
+    "urls": [
+      "https://x.com/nervosnetwork/status/2133171447086604538",
+      "https://x.com/ckba_build/status/2133226982435377387"
+    ]
+  },
+  "highlights": [
+    {
+      "category": "Protocol & Infrastructure",
+      "detail": "Nervos Network asked CoinGecko and CoinMarketCap to update CKB’s project description to reflect its support for multiple signature schemes and the availability of opt-in SPHINCS+ signatures on mainnet.",
+      "urls": [
+        "https://x.com/nervosnetwork/status/2133053592546459897"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "A builder introduced CKB Mines on testnet, describing a game designed to prevent the operator from rigging the board or withholding winnings.",
+      "urls": [
+        "https://talk.nervos.org/t/11484"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "The Fibup developer introduced a non-custodial service for utility and gift-card purchases that uses Fiber hold invoices to link payment settlement to delivery.",
+      "urls": [
+        "https://x.com/ebubedev/status/2133154197151387657"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "CKB Community Fund DAO Updates reported that KeyMe, a proposal for an open air-gapped CKB signer, passed verification with 55.18% approval. The first payment is on hold pending an authorship correction by December 30.",
+      "urls": [
+        "https://x.com/ckbdaoupdates/status/2133170420182634669",
+        "https://talk.nervos.org/t/11258"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "A Nervos Talk participant asked whether the DAO should pause funding to review how it operates, raising the question for community discussion.",
+      "urls": [
+        "https://talk.nervos.org/t/11476"
+      ]
+    },
+    {
+      "category": "Community & Events",
+      "detail": "The Fiber Network Product Hackathon was promoted ahead of its December 18 UTC submission deadline, with $20,000 in prizes for user-facing payment products.",
+      "urls": [
+        "https://x.com/buildsoon/status/2133159452312285245",
+        "https://x.com/w3b_ai_sr/status/2133238976224051662"
+      ]
+    },
+    {
+      "category": "Protocol & Infrastructure",
+      "detail": "CKBA shared a Builder Story interview with Arthur Zhang on Reddit. He explained how CellScript makes before-and-after cell states explicit and described an experimental Layer 2 for testing shared state and parallel execution.",
+      "urls": [
+        "https://www.reddit.com/r/NervosNetwork/comments/1ym8t70/"
+      ]
+    }
+  ],
+  "sentiment": {
+    "end": "2026-12-16",
+    "partial": true,
+    "gaps": [
+      "reddit:headline-only",
+      "reddit:partial-comments",
+      "x:summary-only",
+      "x:legacy"
+    ],
+    "today": {
+      "start": "2026-12-16",
+      "end": "2026-12-16",
+      "days": 1,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "reddit",
+        "telegram"
+      ],
+      "sample": 125,
+      "topics": [
+        {
+          "name": "Fiber hackathon",
+          "trend": null
+        },
+        {
+          "name": "DAO funding",
+          "trend": null
+        },
+        {
+          "name": "Quantum security",
+          "trend": null
+        },
+        {
+          "name": "Fiber payments",
+          "trend": null
+        },
+        {
+          "name": "DAO governance",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 21,
+        "neutral": 56,
+        "negative": 23
+      },
+      "market": "Limited data",
+      "ecosystem": "Mixed",
+      "note": ""
+    },
+    "week": {
+      "start": "2026-12-10",
+      "end": "2026-12-16",
+      "days": 7,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "reddit",
+        "telegram"
+      ],
+      "sample": 476,
+      "topics": [
+        {
+          "name": "Quantum security",
+          "trend": null
+        },
+        {
+          "name": "Fiber hackathon",
+          "trend": null
+        },
+        {
+          "name": "Fiber payments",
+          "trend": null
+        },
+        {
+          "name": "DAO funding",
+          "trend": null
+        },
+        {
+          "name": "CKB price",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 22,
+        "neutral": 62,
+        "negative": 16
+      },
+      "market": "Mixed",
+      "ecosystem": "Neutral",
+      "note": ""
+    }
+  },
+  "telegram": {
+    "date": "2026-12-16",
+    "messageCount": 146,
+    "participantCount": 34,
+    "paragraphs": [
+      "Fiber hackathon teams tested one another’s demos for task payouts, payment links, and cash pickup. The feedback identified concrete problems to fix before judging, including mobile passkey compatibility, restarting a test session, and making the payment network clear to testers.",
+      "A Community Fund DAO update said the first grant payment would be held pending a correction to the team and authorship record."
+    ]
+  },
+  "downloads": {
+    "markdown": "https://nervoslens.top/api/briefings?day=2026-12-17",
+    "pdf": "https://nervoslens.top/editions/Nervos-Today-2026-12-16.pdf",
+    "jpg": "https://nervoslens.top/editions/Nervos-Today-2026-12-16.jpg"
+  }
+}
