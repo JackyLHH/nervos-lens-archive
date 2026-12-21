@@ -1,0 +1,121 @@
+{
+  "version": 1,
+  "reportingDate": "2026-12-19",
+  "timeZone": "UTC",
+  "editionSha256": "cfeccc69ff79f0ba7fb486ef8f87182e7ba78ee74a8e27e4e9deddafa68f4ca3",
+  "supplementSha256": "44319285093b6685c1d513914d4e327638e71491f79cf5c3f21f27ea2650a794",
+  "sentiment": {
+    "sample": 86,
+    "sources": [
+      "x",
+      "nervos-talk",
+      "telegram"
+    ],
+    "comparable": true,
+    "topics": [
+      {
+        "rank": 1,
+        "name": "Fiber hackathon"
+      },
+      {
+        "rank": 2,
+        "name": "Post-quantum migration"
+      },
+      {
+        "rank": 3,
+        "name": "Fiber Network"
+      },
+      {
+        "rank": 4,
+        "name": "Wallets"
+      },
+      {
+        "rank": 5,
+        "name": "Community collaboration"
+      }
+    ],
+    "mood": {
+      "positive": 57,
+      "neutral": 29,
+      "negative": 14
+    },
+    "netMoodPp": 43,
+    "partial": true,
+    "gaps": [
+      "reddit:headline-only",
+      "reddit:partial-comments",
+      "telegram:partial",
+      "x:summary-only",
+      "x:legacy"
+    ]
+  },
+  "market": {
+    "closeUsd": 0.0013765730243377496,
+    "marketCapUsd": 69484073.30902995,
+    "hashRatePhs": 98.2806718869224
+  },
+  "activity": {
+    "x": 33,
+    "reddit": 0,
+    "topics": 3,
+    "replies": 16
+  },
+  "telegram": {
+    "messageCount": 116,
+    "participantCount": 35,
+    "messagesPerUser": 3.3142857142857145
+  },
+  "categories": {
+    "Protocol & Infrastructure": 0,
+    "Apps & Ecosystem Projects": 2,
+    "DAOs & Funding": 2,
+    "Community & Events": 2,
+    "Security & Incidents": 0,
+    "Others": 0
+  },
+  "projectMentions": {
+    "Quantum Purse": 2,
+    "Bitcoin Light": 1,
+    "TicoWorld": 1
+  },
+  "forumFollowUps": {
+    "total": 11,
+    "inBriefings": 5,
+    "authorReplies": 6,
+    "questions": 0,
+    "updates": 2
+  },
+  "whatToWatch": {
+    "total": 2,
+    "open": 2,
+    "updated": 0,
+    "responded": 0,
+    "resolved": 0
+  },
+  "developerMomentum": null,
+  "coverage": {
+    "incompleteFeeds": [],
+    "dailyActivitySnapshot": true,
+    "redditSnapshot": true,
+    "repliesPartial": false,
+    "redditPartial": false,
+    "redditEstimated": false,
+    "telegramPartial": true,
+    "forumFollowUpsPartial": false,
+    "projectMentionsPartial": true
+  },
+  "methods": {
+    "feeds": {
+      "x": "/api/grok-x/published",
+      "reddit": "/api/reddit",
+      "nervos-talk": "/api/nervos-talk?scope=activity"
+    },
+    "activity": "Use published daily totals when present, otherwise public feeds by creation time. Null means unavailable.",
+    "sentiment": "Only the reporting day contributes to mood and ranks. Coverage flags refer to the published edition.",
+    "editorial": "Dated edition including the lead story. What to Watch counts updates supported by that day’s public references.",
+    "projects": "Nonzero mentions in public titles and reply excerpts, deduplicated by text. Telegram counts once per project per daily summary.",
+    "forum": "Replies to earlier UTC days’ topics. Author and briefing counts may overlap other counts.",
+    "market": "Edition quotes from CoinGecko (USD, UTC) and CKB Explorer (PH/s, UTC+8).",
+    "developerMomentum": "CKB Pulse rolling windows are not historical UTC-day observations."
+  }
+}

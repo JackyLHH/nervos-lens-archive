@@ -1,0 +1,161 @@
+{
+  "publication": "Nervos Lens",
+  "reportingDate": "2026-12-20",
+  "windowStart": "2026-12-20T00:00:00.000Z",
+  "windowEnd": "2026-12-21T00:00:00.000Z",
+  "generatedAt": "2026-12-21T01:00:00.542Z",
+  "url": "https://nervoslens.top/?view=digest&day=2026-12-21",
+  "sources": [
+    "x",
+    "nervos-talk",
+    "reddit"
+  ],
+  "market": {
+    "closeUsd": 0.0014041360084326695,
+    "marketCapUsd": 68989391.12261096,
+    "hashRatePhs": 99.7465020454842
+  },
+  "topStory": {
+    "headline": "FiberContinuity tests wallet sync across desktop and mobile",
+    "category": "Apps & Ecosystem Projects",
+    "detail": "FiberContinuity’s developer reported deploying v1.4.0 and testing wallet-view synchronization on physical desktop and mobile devices. The update adds QR pairing, encrypted invitations and support for multiple companion devices. Wallet-view synchronization leaves signing permissions unchanged, and node recovery tests remain limited to disposable Fiber Testnet nodes.",
+    "urls": [
+      "https://talk.nervos.org/t/11396/11"
+    ]
+  },
+  "highlights": [
+    {
+      "category": "DAOs & Funding",
+      "detail": "Rypto requested $6,000 over four months for a second CKB advocacy campaign, including short videos, written posts and a monthly live Q&A. The proposal seeks retroactive funding for December content.",
+      "urls": [
+        "https://talk.nervos.org/t/11523",
+        "https://x.com/ckbdaoupdates/status/2134645203151528236"
+      ]
+    },
+    {
+      "category": "Community & Events",
+      "detail": "A builder confirmed that three Fiber hackathon entries came from university friends sharing a development machine and release tooling. The builder said none had applied for DAO or Spark funding. A separate reply pointed out that the hackathon rules allow multiple submissions.",
+      "urls": [
+        "https://talk.nervos.org/t/11521/3",
+        "https://talk.nervos.org/t/11521/2"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "A forum thread asked CKB holders to engage earlier in grant reviews and try funded apps. Replies questioned what users owe grantees, and the author clarified that the call was for voluntary testing and feedback.",
+      "urls": [
+        "https://talk.nervos.org/t/11524",
+        "https://talk.nervos.org/t/11524/4",
+        "https://talk.nervos.org/t/11524/5"
+      ]
+    }
+  ],
+  "sentiment": {
+    "end": "2026-12-20",
+    "partial": true,
+    "gaps": [
+      "reddit:headline-only",
+      "reddit:partial-comments",
+      "telegram:partial",
+      "x:summary-only",
+      "x:legacy"
+    ],
+    "today": {
+      "start": "2026-12-20",
+      "end": "2026-12-20",
+      "days": 1,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "telegram"
+      ],
+      "sample": 60,
+      "topics": [
+        {
+          "name": "CKB price",
+          "trend": null
+        },
+        {
+          "name": "Grant accountability",
+          "trend": null
+        },
+        {
+          "name": "Ecosystem adoption",
+          "trend": null
+        },
+        {
+          "name": "Post-quantum adoption",
+          "trend": null
+        },
+        {
+          "name": "Fiber hackathon",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 36,
+        "neutral": 49,
+        "negative": 15
+      },
+      "market": "Optimistic",
+      "ecosystem": "Mixed",
+      "note": ""
+    },
+    "week": {
+      "start": "2026-12-14",
+      "end": "2026-12-20",
+      "days": 7,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "reddit",
+        "telegram"
+      ],
+      "sample": 376,
+      "topics": [
+        {
+          "name": "Post-quantum adoption",
+          "trend": null
+        },
+        {
+          "name": "Fiber payments",
+          "trend": null
+        },
+        {
+          "name": "Grant accountability",
+          "trend": null
+        },
+        {
+          "name": "Fiber hackathon",
+          "trend": null
+        },
+        {
+          "name": "CKB price",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 33,
+        "neutral": 48,
+        "negative": 19
+      },
+      "market": "Optimistic",
+      "ecosystem": "Mixed",
+      "note": ""
+    }
+  },
+  "telegram": {
+    "date": "2026-12-20",
+    "messageCount": 64,
+    "participantCount": 29,
+    "paragraphs": [
+      "Participants discussed how to turn interest in post-quantum technology into regular use of CKB applications. They pointed to stablecoins, easier wallets and an application people would keep using. They also discussed how to help newcomers find active places to ask questions.",
+      "Governance discussion covered a proposal to fund more CKB educational content. Some questioned its value, while others asked how suspicious endorsements would be reviewed before a proposal advances to a token-holder vote. A separate voting reminder drew attention to a proposal approaching its deadline below the approval threshold."
+    ]
+  },
+  "downloads": {
+    "markdown": "https://nervoslens.top/api/briefings?day=2026-12-21",
+    "pdf": "https://nervoslens.top/editions/Nervos-Today-2026-12-20.pdf",
+    "jpg": "https://nervoslens.top/editions/Nervos-Today-2026-12-20.jpg"
+  }
+}
