@@ -1,0 +1,230 @@
+{
+  "publication": "Nervos Lens",
+  "reportingDate": "2026-12-27",
+  "windowStart": "2026-12-27T00:00:00.000Z",
+  "windowEnd": "2026-12-28T00:00:00.000Z",
+  "generatedAt": "2026-12-28T01:05:09.837Z",
+  "url": "https://nervoslens.top/?view=digest&day=2026-12-28",
+  "sources": [
+    "x",
+    "nervos-talk"
+  ],
+  "market": {
+    "closeUsd": 0.0012479572070188405,
+    "marketCapUsd": 62780504.12664622,
+    "hashRatePhs": 93.21632296413837
+  },
+  "topStory": {
+    "headline": "Cais 7 opens browser-game beta on CKB testnet",
+    "category": "Apps & Ecosystem Projects",
+    "detail": "Luso Crypto Labs opened the Cais 7 browser shooter for testing on CKB testnet through December 31 at 23:59 UTC. Players can sign in by email or with a testnet wallet, and those who play online during the beta can earn a Founder badge through Sorus.",
+    "urls": [
+      "https://talk.nervos.org/t/11595",
+      "https://x.com/lusocryptolabs/status/2137260075047604727"
+    ]
+  },
+  "highlights": [
+    {
+      "category": "Protocol & Infrastructure",
+      "detail": "The ckb-cycle-tools developer published a standalone GitHub Action for reporting changes in CKB script cycle usage on pull requests. The new version adds a differential flamegraph, and an example pull request shows the check flagging a cycle regression. The next planned external test is on the Cells contracts.",
+      "urls": [
+        "https://talk.nervos.org/t/11446/6"
+      ]
+    },
+    {
+      "category": "Protocol & Infrastructure",
+      "detail": "The Sorus developer reported that a badge transfer signed before five other updates to the same shard still passed on a local node. A discussion with a Morph contributor identified an open design question about settling badges after a channel closes. The proposed integration has yet to be built.",
+      "urls": [
+        "https://talk.nervos.org/t/11587/4",
+        "https://talk.nervos.org/t/11587/3"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "The Spark Program committee reported that it sent the first 20% installment, 62,015.6 CKB, to the CKB Quantum Exposure Index project. The recipient confirmed receipt.",
+      "urls": [
+        "https://talk.nervos.org/t/11453/6",
+        "https://talk.nervos.org/t/11453/7"
+      ]
+    },
+    {
+      "category": "Community & Events",
+      "detail": "A new Builder Story profiles Tea, the developer behind Quantum Purse. The interview traces the move from a post-quantum lock prototype to a wallet and discusses how the Khie protocol could connect native wallets with browser applications through CCC.",
+      "urls": [
+        "https://talk.nervos.org/t/11594",
+        "https://x.com/yixiu_yx/status/2137209551502074056"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "Pocket Node shared a preview of the wallet’s upcoming iOS interface.",
+      "urls": [
+        "https://x.com/pocketnodeckb/status/2137253589219512644"
+      ]
+    }
+  ],
+  "sentiment": {
+    "end": "2026-12-27",
+    "partial": true,
+    "gaps": [
+      "reddit:headline-only",
+      "reddit:limited-search",
+      "reddit:partial-comments",
+      "telegram:partial",
+      "x:summary-only"
+    ],
+    "today": {
+      "start": "2026-12-27",
+      "end": "2026-12-27",
+      "days": 1,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "telegram"
+      ],
+      "sample": 46,
+      "topics": [
+        {
+          "name": "CKB market",
+          "trend": null
+        },
+        {
+          "name": "Post-quantum signatures",
+          "trend": null
+        },
+        {
+          "name": "Trading",
+          "trend": null
+        },
+        {
+          "name": "CKB adoption",
+          "trend": null
+        },
+        {
+          "name": "Quantum Purse",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 35,
+        "neutral": 48,
+        "negative": 17
+      },
+      "market": "Optimistic",
+      "ecosystem": "Neutral",
+      "note": ""
+    },
+    "week": {
+      "start": "2026-12-21",
+      "end": "2026-12-27",
+      "days": 7,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "reddit",
+        "telegram"
+      ],
+      "sample": 439,
+      "topics": [
+        {
+          "name": "CKB market",
+          "trend": null
+        },
+        {
+          "name": "Post-quantum signatures",
+          "trend": null
+        },
+        {
+          "name": "DAO funding",
+          "trend": null
+        },
+        {
+          "name": "CKB promotion",
+          "trend": null
+        },
+        {
+          "name": "CKB adoption",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 39,
+        "neutral": 41,
+        "negative": 20
+      },
+      "market": "Mixed",
+      "ecosystem": "Optimistic",
+      "note": ""
+    }
+  },
+  "developerActivity": {
+    "asOf": "2026-12-28T01:22:43.318Z",
+    "day": {
+      "projects": [
+        {
+          "repo": "RaheemJnr/pocket-node",
+          "organisation": null
+        },
+        {
+          "repo": "CKBFansDAO/ckbdapps",
+          "organisation": "CKBFansDAO"
+        },
+        {
+          "repo": "RetricSu/ckb-faucet",
+          "organisation": null
+        },
+        {
+          "repo": "wraith-protocol/demo",
+          "organisation": "wraith-protocol"
+        },
+        {
+          "repo": "wraith-protocol/contracts",
+          "organisation": "wraith-protocol"
+        }
+      ],
+      "people": [
+        "RaheemJnr",
+        "yixyxiu",
+        "RetricSu",
+        "truthixify",
+        "gbengaeben"
+      ]
+    },
+    "news": [
+      {
+        "repo": "chukwuma619/fiber-freight-pay",
+        "organisation": null,
+        "description": ""
+      },
+      {
+        "repo": "LusoCryptoLabs/sorus",
+        "organisation": "LusoCryptoLabs",
+        "description": "Badges, tickets and collectibles on Nervos CKB that nobody locks CKB to hold"
+      },
+      {
+        "repo": "ckb-service-runner/csr-services",
+        "organisation": "ckb-service-runner",
+        "description": "Source code of services for the CKB Service Runner (CSR)."
+      },
+      {
+        "repo": "Xcodes-chain/molecule-integration-tests",
+        "organisation": null,
+        "description": "External single-module integration test harness for nervosnetwork/molecule (baseline + PR validation)"
+      }
+    ]
+  },
+  "telegram": {
+    "date": "2026-12-27",
+    "messageCount": 48,
+    "participantCount": 24,
+    "paragraphs": [
+      "Participants discussed support for more tokens in payment channels, cross-chain swap tests and an invitation to try a multiplayer browser game.",
+      "Some questioned how projects pay for promotion. Traders also debated whether following large market participants can leave smaller traders exposed to liquidations."
+    ]
+  },
+  "downloads": {
+    "markdown": "https://nervoslens.top/api/briefings?day=2026-12-28",
+    "pdf": "https://nervoslens.top/editions/Nervos-Today-2026-12-27.pdf",
+    "jpg": "https://nervoslens.top/editions/Nervos-Today-2026-12-27.jpg"
+  }
+}

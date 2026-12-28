@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "reportingDate": "2026-12-25",
+  "timeZone": "UTC",
+  "editionSha256": "de80743c1394a39ea09bdd639a35ec1a11e3892e1a2cfa5eed0fb628bc7ba38d",
+  "supplementSha256": "c821c3119d1bf973d3728ac8b2f593e4377df77de5824094f71cc1ef0f93202d",
+  "sentiment": {
+    "sample": 92,
+    "sources": [
+      "x",
+      "nervos-talk",
+      "reddit",
+      "telegram"
+    ],
+    "comparable": true,
+    "topics": [
+      {
+        "rank": 1,
+        "name": "Community events"
+      },
+      {
+        "rank": 2,
+        "name": "Post-quantum security"
+      },
+      {
+        "rank": 3,
+        "name": "CKB price"
+      },
+      {
+        "rank": 4,
+        "name": "Fiber payments"
+      },
+      {
+        "rank": 5,
+        "name": "CKB outreach"
+      }
+    ],
+    "mood": {
+      "positive": 54,
+      "neutral": 34,
+      "negative": 12
+    },
+    "netMoodPp": 42,
+    "partial": true,
+    "gaps": [
+      "nervos-talk:headline-only",
+      "reddit:headline-only",
+      "reddit:limited-search",
+      "reddit:partial-comments",
+      "telegram:partial",
+      "x:summary-only"
+    ]
+  },
+  "market": {
+    "closeUsd": 0.001258088687248114,
+    "marketCapUsd": 65865182.60151706,
+    "hashRatePhs": 77.54132922477683
+  },
+  "activity": {
+    "x": 44,
+    "reddit": 1,
+    "topics": 5,
+    "replies": 38
+  },
+  "telegram": {
+    "messageCount": 67,
+    "participantCount": 22,
+    "messagesPerUser": 3.0454545454545454
+  },
+  "categories": {
+    "Protocol & Infrastructure": 3,
+    "Apps & Ecosystem Projects": 2,
+    "DAOs & Funding": 2,
+    "Community & Events": 0,
+    "Security & Incidents": 0,
+    "Others": 0
+  },
+  "projectMentions": {
+    "CKAutomata": 2,
+    "Scryve": 1
+  },
+  "forumFollowUps": {
+    "total": 30,
+    "inBriefings": 7,
+    "authorReplies": 6,
+    "questions": 2,
+    "updates": 1
+  },
+  "whatToWatch": {
+    "total": 5,
+    "open": 3,
+    "updated": 1,
+    "responded": 1,
+    "resolved": 0
+  },
+  "developerMomentum": null,
+  "coverage": {
+    "incompleteFeeds": [
+      "reddit"
+    ],
+    "dailyActivitySnapshot": true,
+    "redditSnapshot": true,
+    "repliesPartial": false,
+    "redditPartial": true,
+    "redditEstimated": false,
+    "telegramPartial": true,
+    "forumFollowUpsPartial": false,
+    "projectMentionsPartial": true
+  },
+  "methods": {
+    "feeds": {
+      "x": "/api/grok-x/published",
+      "reddit": "/api/reddit",
+      "nervos-talk": "/api/nervos-talk?scope=activity"
+    },
+    "activity": "Use published totals when available. A higher live count of distinct Reddit threads includes late discoveries. Null means unavailable.",
+    "sentiment": "Only the reporting day contributes to mood and ranks. Coverage flags refer to the published edition.",
+    "editorial": "Dated edition including the lead story. What to Watch counts updates supported by that day’s public references.",
+    "projects": "Nonzero mentions in public titles and reply excerpts, deduplicated by text. Telegram counts once per project per daily summary.",
+    "forum": "Replies to earlier UTC days’ topics. Author and briefing counts may overlap other counts.",
+    "market": "Edition quotes from CoinGecko (USD, UTC) and CKB Explorer (PH/s, UTC+8).",
+    "developerMomentum": "CKB Pulse rolling windows are not historical UTC-day observations."
+  }
+}

@@ -1,0 +1,175 @@
+{
+  "publication": "Nervos Lens",
+  "reportingDate": "2026-12-21",
+  "windowStart": "2026-12-21T00:00:00.000Z",
+  "windowEnd": "2026-12-22T00:00:00.000Z",
+  "generatedAt": "2026-12-22T01:02:31.580Z",
+  "url": "https://nervoslens.top/?view=digest&day=2026-12-22",
+  "sources": [
+    "x",
+    "nervos-talk",
+    "reddit"
+  ],
+  "market": {
+    "closeUsd": 0.0012472728434983758,
+    "marketCapUsd": 70378954.99258232,
+    "hashRatePhs": 81.99575081892645
+  },
+  "topStory": {
+    "headline": "Data.cell proposes independently verifiable alerts for large CKB transfers",
+    "category": "Protocol & Infrastructure",
+    "detail": "Data.cell opened a discussion on a proposed open-source monitor for large CKB transfers. Each alert would include evidence an independent tool could replay. Reports would also show which blocks were scanned so readers could distinguish a complete scan with no matches from an interrupted scan.",
+    "urls": [
+      "https://talk.nervos.org/t/11526"
+    ]
+  },
+  "highlights": [
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "Fiber Studio Mobile released an Android testnet build that removes manual setup steps from its earlier proof of concept.",
+      "urls": [
+        "https://talk.nervos.org/t/11496/3"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "Quorate presented a Fiber testnet prototype for group bookings. It uses conditional payments to collect each participant’s final share and release the remainder, so organizers can avoid covering shortfalls themselves.",
+      "urls": [
+        "https://x.com/quorate_/status/2134970185148678445",
+        "https://x.com/quorate_/status/2134966488456982568"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "A Reddit thread brought Rypto's second-phase proposal to the wider community. The proposal requests $6,000 over four months to continue short videos and written explainers and add a monthly CKB Q&A.",
+      "urls": [
+        "https://www.reddit.com/r/NervosNetwork/comments/1yq5mjw/"
+      ]
+    },
+    {
+      "category": "DAOs & Funding",
+      "detail": "A forum discussion proposed a 90-day experiment to pay for useful CKB content based on verified shares, with reviews after each 30-day period. It would exclude trading calls and price speculation.",
+      "urls": [
+        "https://talk.nervos.org/t/11528",
+        "https://talk.nervos.org/t/11528/2"
+      ]
+    },
+    {
+      "category": "Apps & Ecosystem Projects",
+      "detail": "ChainTagPay asked the forum for feedback on a payment identity that would let users give merchants or applications spending permission tied to limits, approved recipients and expiry dates.",
+      "urls": [
+        "https://talk.nervos.org/t/11536"
+      ]
+    }
+  ],
+  "sentiment": {
+    "end": "2026-12-21",
+    "partial": true,
+    "gaps": [
+      "reddit:headline-only",
+      "reddit:partial-comments",
+      "partial",
+      "telegram:partial",
+      "x:summary-only",
+      "x:legacy"
+    ],
+    "today": {
+      "start": "2026-12-21",
+      "end": "2026-12-21",
+      "days": 1,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "reddit",
+        "telegram"
+      ],
+      "sample": 80,
+      "topics": [
+        {
+          "name": "CKB price",
+          "trend": null
+        },
+        {
+          "name": "Ecosystem outreach",
+          "trend": null
+        },
+        {
+          "name": "DAO grants",
+          "trend": null
+        },
+        {
+          "name": "Post-quantum adoption",
+          "trend": null
+        },
+        {
+          "name": "App adoption",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 34,
+        "neutral": 35,
+        "negative": 31
+      },
+      "market": "Concerned",
+      "ecosystem": "Mixed",
+      "note": ""
+    },
+    "week": {
+      "start": "2026-12-15",
+      "end": "2026-12-21",
+      "days": 7,
+      "sources": [
+        "x",
+        "nervos-talk",
+        "reddit",
+        "telegram"
+      ],
+      "sample": 431,
+      "topics": [
+        {
+          "name": "DAO grants",
+          "trend": null
+        },
+        {
+          "name": "Post-quantum adoption",
+          "trend": null
+        },
+        {
+          "name": "CKB price",
+          "trend": null
+        },
+        {
+          "name": "CKB development",
+          "trend": null
+        },
+        {
+          "name": "Fiber hackathon",
+          "trend": null
+        }
+      ],
+      "mood": {
+        "positive": 34,
+        "neutral": 44,
+        "negative": 22
+      },
+      "market": "Mixed",
+      "ecosystem": "Mixed",
+      "note": ""
+    }
+  },
+  "telegram": {
+    "date": "2026-12-21",
+    "messageCount": 98,
+    "participantCount": 30,
+    "paragraphs": [
+      "Participants discussed how CKB could make its case to developers, businesses and institutions. Some supported leading with quantum resistance. Others asked for more concrete examples of what organizations could use today and pointed to Fiber and the recent payments hackathon as examples of developer interest.",
+      "Discussion also covered a Fiber prototype for splitting group expenses, a mobile Fiber wallet prototype and a reported macOS update issue with Neuron."
+    ]
+  },
+  "downloads": {
+    "markdown": "https://nervoslens.top/api/briefings?day=2026-12-22",
+    "pdf": "https://nervoslens.top/editions/Nervos-Today-2026-12-21.pdf",
+    "jpg": "https://nervoslens.top/editions/Nervos-Today-2026-12-21.jpg"
+  }
+}
