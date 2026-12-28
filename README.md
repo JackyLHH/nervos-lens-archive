@@ -1,16 +1,16 @@
-# Nervos Today
+# Nervos Lens Archive
 
-[Browse Nervos Weekly](weekly/) · Monday to Sunday in UTC
+[Browse Nervos Weekly](weekly/) · [Latest daily issue](https://nervoslens.top) · [Live analysis](https://nervoslens.top/?view=analysis) · [Methodology](https://nervoslens.top/?view=methodology)
 
-Daily briefings from [Nervos Lens](https://nervoslens.top) are permanently archived here as PDF, Markdown and JSON.
-Each available daily statistical summary is stored alongside its issue as `analysis.json`.
-Dates refer to the reporting day in UTC. Previous revisions remain in Git history.
+**Nervos Today** and **Nervos Weekly** are permanently archived here. Each issue has a PDF, Markdown, the published JSON and a separate `analysis.json` with public statistics. Git history preserves earlier revisions.
 
-**Latest · 2026-12-27**  —  [PDF](2026/12/2026-12-27/Nervos-Today-2026-12-27.pdf) · [Markdown](2026/12/2026-12-27/Nervos-Today-2026-12-27.md) · [JSON](2026/12/2026-12-27/Nervos-Today-2026-12-27.json) · [Analysis](2026/12/2026-12-27/analysis.json)
+Every Monday at 03:00 UTC, the archive checks the previous Monday through Sunday for seven daily issues and one weekly issue. It also checks the [website archive](https://nervoslens.top/?view=digest) for late issues and revisions while they remain among the latest 17 editions of each publication.
 
-## Archive · 14 issues
+## Nervos Today · 14 issues
 
-Select a day to open its folder. The last column links to a snapshot of the daily figures. Missing observations remain unknown. Coverage flags identify partial inputs.
+**Latest archived issue · 2026-12-27**  —  [PDF](2026/12/2026-12-27/Nervos-Today-2026-12-27.pdf) · [Markdown](2026/12/2026-12-27/Nervos-Today-2026-12-27.md) · [JSON](2026/12/2026-12-27/Nervos-Today-2026-12-27.json) · [Analysis](2026/12/2026-12-27/analysis.json)
+
+Select a UTC reporting day to open its folder. The last column links to that day’s statistics. Check `coverage` for gaps. A count of `0` means no items were recorded. A `null` count means the total was unknown. Live figures can change after archiving as more posts are verified.
 
 ### 2026
 
