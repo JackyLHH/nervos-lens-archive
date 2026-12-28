@@ -1,5 +1,7 @@
 # Nervos Today
 
+[Browse Nervos Weekly](weekly/) · Monday to Sunday in UTC
+
 Daily briefings from [Nervos Lens](https://nervoslens.top) are permanently archived here as PDF, Markdown and JSON.
 Each available daily statistical summary is stored alongside its issue as `analysis.json`.
 Dates refer to the reporting day in UTC. Previous revisions remain in Git history.
